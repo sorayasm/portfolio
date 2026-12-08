@@ -24,7 +24,7 @@ export const site: SiteConfig = {
   name: "Soraya Sacaan",
   // The address shown in the contact form's mail link. It is visible in the
   // page source, so consider a dedicated address to reduce spam.
-  email: "sorayasm.periodista@gmail.com",
+  email: "sorayasm.dev@gmail.com",
   github: "https://github.com/sorayasm",
   linkedin: "https://www.linkedin.com/in/sorayasm",
   npm: "https://www.npmjs.com/~sorayasm",

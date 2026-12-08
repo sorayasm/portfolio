@@ -123,7 +123,7 @@ export const content: Record<Language, Content> = {
       eyebrow: "Web UI developer",
       title: "Building digital experiences through code, design and data.",
       description:
-        "Front-end developer and journalist with over a decade in digital products. I build accessible interfaces, design systems and data visualizations with React and TypeScript.",
+        "Front-end developer and music journalist with over a decade in digital products. I build accessible interfaces, design systems and data visualizations with React and TypeScript, for tech products and for music and culture.",
       primary: "See selected work",
       secondary: "Get in touch",
       image: "/desktop.jpg",
@@ -174,7 +174,7 @@ export const content: Record<Language, Content> = {
       paragraphs: [
         "I'm Soraya Sacaan, a front-end developer and journalist with over a decade of experience in digital products. For more than seven years I built web applications, design systems and reusable interface components with React, React Native and TypeScript, working with interdisciplinary international teams.",
         "Before that I ran my own digital agency and worked on communication and social innovation projects. That background shapes how I work: I care about the people who will use an interface, and about telling clear stories with data.",
-        "Outside client work I founded Mujeres del Blues in 2019, a platform and network that makes women in the blues visible, with a podcast and a festival in Chile. Its observatory and its streaming platform are the projects above.",
+        "Outside client work I founded Mujeres del Blues in 2019, a platform and network that makes women in the blues visible, with a podcast and a festival in Chile. Its observatory and the podcast's streaming site are two of the projects above.",
       ],
       figures: [
         { value: "10+", label: "Years building digital products" },
@@ -234,7 +234,7 @@ export const content: Record<Language, Content> = {
           role: "Web UI developer · Globant",
           period: "April 2021 – January 2026",
           points: [
-            "Built large-scale enterprise web applications with React, React Native and TypeScript.",
+            "Built video streaming apps for web, Xbox and Smart TVs (LG and Samsung) with React, React Native and TypeScript.",
             "Built and maintained design systems and reusable interface components.",
             "Worked with international, multidisciplinary teams in agile environments.",
             "Modernized applications, refactored code and resolved technical debt.",
@@ -314,7 +314,7 @@ export const content: Record<Language, Content> = {
         { title: "Delivery", items: ["Git and GitHub", "GitHub Actions", "npm"] },
         {
           title: "Languages",
-          items: ["Spanish (native)", "English (B2)", "Italian (A2)"],
+          items: ["Spanish (native)", "English (C1)", "Italian (A2)"],
         },
       ],
     },
@@ -341,7 +341,7 @@ export const content: Record<Language, Content> = {
       },
     },
     footer: {
-      description: "Web developer and journalist. Built with Vietri DS.",
+      description: "Web developer and music journalist. Built with Vietri DS.",
       linksLabel: "Footer links",
       external: "(opens in a new tab)",
       legal: "© {year} Soraya Sacaan. All rights reserved.",
@@ -355,7 +355,7 @@ export const content: Record<Language, Content> = {
   },
 
   es: {
-    meta: { title: "Soraya Sacaan - Desarrolladora web IU" },
+    meta: { title: "Soraya Sacaan - Desarrolladora web UI" },
     skip: "Saltar al contenido",
     nav: {
       ariaLabel: "Principal",
@@ -374,7 +374,7 @@ export const content: Record<Language, Content> = {
       eyebrow: "Desarrolladora web UI",
       title: "Diseño y desarrollo experiencias digitales con código, diseño y datos.",
       description:
-        "Desarrolladora web UI y periodista con más de una década en productos digitales. Desarrollo interfaces accesibles, sistemas de diseño y visualizaciones de datos con React y TypeScript.",
+        "Desarrolladora web UI y periodista musical con más de una década en productos digitales. Desarrollo interfaces accesibles, sistemas de diseño y visualizaciones de datos con React y TypeScript, para productos tecnológicos y para la música y la cultura.",
       primary: "Ver proyectos",
       secondary: "Contáctame",
       image: "/desktop.jpg",
@@ -402,7 +402,7 @@ export const content: Record<Language, Content> = {
           id: "streaming",
           title: "El Blues es Femenino",
           description:
-            "Un sitio para el proyecto El Blues es Femenino, podcast de entrevistas con 29 capítulos en tres temporadas, cada uno con su flyer, y las playlists en cuatro servicios de música.",
+            "Un sitio de streaming para El Blues es Femenino, podcast de entrevistas con 29 capítulos en tres temporadas, cada uno con su flyer, y las playlists en cuatro servicios de música.",
           imageAlt:
             "Página de inicio del sitio de El Blues es Femenino: el nombre del podcast sobre una foto de la presentadora en el estudio, con los botones para ver lo más reciente y escuchar en las plataformas de música.",
           tags: ["React", "TypeScript", "Vietri DS"],
@@ -425,7 +425,7 @@ export const content: Record<Language, Content> = {
       paragraphs: [
         "Soy Soraya Sacaan, desarrolladora web UI y periodista con más de una década de experiencia en productos digitales. Durante más de siete años he construido aplicaciones web, sistemas de diseño y componentes de interfaz reutilizables con React, React Native y TypeScript, trabajando con equipos multidisciplinarios internacionales.",
         "Antes dirigí mi propia agencia digital y trabajé en proyectos de comunicación e innovación social. Esa trayectoria marca mi forma de trabajar: me importan las personas que usarán una interfaz y contar historias claras con datos.",
-        "Fuera del trabajo de proyectos de tecnología fundé Mujeres del Blues en 2019, una plataforma y red que da visibilidad a las mujeres en el blues, con un podcast y un festival en Chile. Su observatorio y su plataforma de streaming son los proyectos de arriba.",
+        "Fuera del trabajo de proyectos de tecnología fundé Mujeres del Blues en 2019, una plataforma y red que da visibilidad a las mujeres en el blues, con un podcast y un festival en Chile. Su observatorio y el sitio de streaming del podcast son dos de los proyectos de arriba.",
       ],
       figures: [
         { value: "10+", label: "Años construyendo productos digitales" },
@@ -488,7 +488,7 @@ export const content: Record<Language, Content> = {
           role: "Web UI developer · Globant",
           period: "Abril 2021 – Enero 2026",
           points: [
-            "Desarrollé aplicaciones web empresariales de gran escala con React, React Native y TypeScript.",
+            "Desarrollé aplicaciones de streaming de video para web, Xbox y Smart TVs (LG y Samsung) con React, React Native y TypeScript.",
             "Construí y mantuve sistemas de diseño y componentes de interfaz reutilizables.",
             "Trabajé con equipos internacionales y multidisciplinarios en entornos ágiles.",
             "Modernicé aplicaciones, refactoricé código y resolví deuda técnica.",
@@ -570,7 +570,7 @@ export const content: Record<Language, Content> = {
         { title: "Entrega", items: ["Git y GitHub", "GitHub Actions", "npm"] },
         {
           title: "Idiomas",
-          items: ["Español (nativo)", "Inglés (B2)", "Italiano (A2)"],
+          items: ["Español (nativo)", "Inglés (C1 - Certificado)", "Italiano (A2)"],
         },
       ],
     },
@@ -597,7 +597,7 @@ export const content: Record<Language, Content> = {
       },
     },
     footer: {
-      description: "Desarrolladora web y periodista. Construido con Vietri DS.",
+      description: "Desarrolladora web y periodista musical. Construido con Vietri DS.",
       linksLabel: "Enlaces del pie de página",
       external: "(se abre en una pestaña nueva)",
       legal: "© {year} Soraya Sacaan. Todos los derechos reservados.",
